@@ -1,0 +1,2 @@
+# LibCore
+Library Management System
